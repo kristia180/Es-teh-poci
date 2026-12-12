@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220">
+  <defs>
+    <linearGradient id="tea" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8c56d"/>
+      <stop offset=".55" stop-color="#c77b30"/>
+      <stop offset="1" stop-color="#87451f"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" x2="1">
+      <stop stop-color="#fff" stop-opacity=".75"/>
+      <stop offset=".18" stop-color="#fff" stop-opacity=".16"/>
+      <stop offset=".8" stop-color="#fff" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".6"/>
+    </linearGradient>
+    <clipPath id="cup"><path d="M63 61h94l-12 116q-2 14-14 14H89q-12 0-14-14z"/></clipPath>
+    <linearGradient id="straw" x2="1" y2="1"><stop stop-color="#fff7e8"/><stop offset="1" stop-color="#e2b77f"/></linearGradient>
+  </defs>
+  <circle cx="110" cy="110" r="104" fill="#fff5e7"/>
+  <ellipse cx="110" cy="196" rx="48" ry="8" fill="#653b21" opacity=".12"/>
+  <path d="M121 67 139 20q3-7 9-4t3 10l-18 50" fill="url(#straw)" stroke="#d7a86c" stroke-width="2"/>
+  <g clip-path="url(#cup)">
+    <path d="M61 91h98v105H61z" fill="url(#tea)"/>
+    <path d="M60 92q49 12 100 0v15q-51 12-100 0z" fill="#f3b953" opacity=".55"/>
+    <g fill="#fff9eb" fill-opacity=".72" stroke="#fff" stroke-opacity=".8" stroke-width="2">
+      <path d="m78 77 17-5 8 17-14 12-13-8z"/><path d="m115 72 19 5 4 17-15 9-13-11z"/>
+      <path d="m95 107 16-6 10 16-12 13-16-9z"/><path d="m131 116 17-5 7 15-12 12-15-8z"/>
+    </g>
+    <circle cx="82" cy="151" r="3" fill="#f9dda4"/><circle cx="137" cy="163" r="3" fill="#f9dda4"/>
+  </g>
+  <path d="M63 61h94l-12 116q-2 14-14 14H89q-12 0-14-14z" fill="url(#glass)" stroke="#d6b98f" stroke-width="3"/>
+  <path d="M75 77 86 177" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+  <ellipse cx="110" cy="61" rx="49" ry="12" fill="#fff9ed" stroke="#d6b98f" stroke-width="3"/>
+  <ellipse cx="110" cy="62" rx="40" ry="6" fill="#e1a34b" opacity=".72"/>
+  <path d="M83 146h54" stroke="#fff5df" stroke-width="2" opacity=".62"/>
+  <text x="110" y="160" fill="#fff5df" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" text-anchor="middle">POCI</text>
+</svg>

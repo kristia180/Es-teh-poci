@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220">
+  <defs>
+    <linearGradient id="tea" x2="1" y2="1"><stop stop-color="#edc078"/><stop offset=".52" stop-color="#a85d2d"/><stop offset="1" stop-color="#58321f"/></linearGradient>
+    <linearGradient id="glass" x1="0" x2="1"><stop stop-color="#fff" stop-opacity=".75"/><stop offset=".2" stop-color="#fff" stop-opacity=".15"/><stop offset=".82" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".6"/></linearGradient>
+    <clipPath id="cup"><path d="M63 61h94l-12 116q-2 14-14 14H89q-12 0-14-14z"/></clipPath>
+  </defs>
+  <circle cx="110" cy="110" r="104" fill="#f8eee2"/><ellipse cx="110" cy="196" rx="48" ry="8" fill="#653b21" opacity=".12"/>
+  <path d="M122 67 141 20q3-7 9-4t3 10l-18 50" fill="#fff5dc" stroke="#d7b778" stroke-width="2"/>
+  <g clip-path="url(#cup)"><path d="M61 91h98v105H61z" fill="url(#tea)"/><path d="M61 91h98v26q-48 18-98 0z" fill="#f2d3a2" opacity=".78"/>
+    <g fill="#fff9eb" fill-opacity=".74" stroke="#fff" stroke-opacity=".8" stroke-width="2"><path d="m78 76 17-5 8 17-14 12-13-8z"/><path d="m118 72 17 6 3 16-15 9-13-11z"/></g>
+    <path d="M62 132q24 12 49 0t49 0v14q-24 13-49 0t-49 0zM62 165q24-11 49 0t49 0v16q-24 12-49 0t-49 0z" fill="#58321f" opacity=".8"/><circle cx="87" cy="153" r="3" fill="#f6d293"/>
+  </g>
+  <path d="M63 61h94l-12 116q-2 14-14 14H89q-12 0-14-14z" fill="url(#glass)" stroke="#d6b98f" stroke-width="3"/><path d="M75 77 86 177" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+  <ellipse cx="110" cy="61" rx="49" ry="12" fill="#fff9ed" stroke="#d6b98f" stroke-width="3"/><ellipse cx="110" cy="62" rx="40" ry="6" fill="#e5c28d" opacity=".72"/>
+  <path d="M83 146h54" stroke="#fff5df" stroke-width="2" opacity=".62"/><text x="110" y="160" fill="#fff5df" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" text-anchor="middle">POCI</text>
+</svg>
